@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TaskMaster: To-Do List Planner</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>TaskMaster</h1>
+            <button id="theme-toggle">Toggle Dark/Light Theme</button>
+        </header>
+
+        <div class="filters">
+            <button class="filter-btn" id="all">All</button>
+            <button class="filter-btn" id="active">Active</button>
+            <button class="filter-btn" id="completed">Completed</button>
+        </div>
+
+        <div class="task-input">
+            <input type="text" id="task-input" placeholder="Enter task..." />
+            <select id="priority-select">
+                <option value="low">Low</option>
+                <option value="medium">Medium</option>
+                <option value="high">High</option>
+            </select>
+            <button id="add-task">Add Task</button>
+        </div>
+
+        <ul id="task-list"></ul>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
